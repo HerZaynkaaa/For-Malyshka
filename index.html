@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Babe? Is this you?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #D1577A, #ee9ca7); /* pink gradient */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      flex-direction: column;
+    }
+
+    .border {
+      position: fixed;
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 1.5rem;
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .border.top {
+      top: 0;
+    }
+    .border.bottom {
+      bottom: 0;
+    }
+
+   
+    .scroll {
+      display: flex;
+      width: max-content;
+      animation: scroll 30s linear infinite;
+      animation-delay: 0.1s; 
+    }
+    .scroll span {
+      padding-right: 2rem;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .container {
+      background: #DDAAB9; 
+      padding: 60px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+      text-align: center;
+      width: 400px;
+      z-index: 1;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 20px 0;
+      border-radius: 5px;
+      border: 1px solid #a87182;
+      background: #f9e1e8;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: #a87182;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #8d5e6f;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="border top">
+    <div class="scroll">
+      <span>🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ </span>
+    </div>
+  </div>
+
+
+  <div class="container">
+    <h2>Enter Super Secret Word Here</h2>
+    <input type="text" id="secretInput" placeholder="Enter word here">
+    <button onclick="checkPassword()">Submit</button>
+  </div>
+
+
+  <div class="border bottom">
+    <div class="scroll">
+           <span>🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ 🎀 ❤️ ✨ </span>
+     
+    </div>
+  </div>
+
+  <script>
+  function checkPassword() {
+    const input = document.getElementById("secretInput").value.trim();
+
+    if (input === "Bread") {
+      window.location.href = "main.html";
+    } else {
+      window.location.href = "https://youtu.be/hiRacdl02w4?t=25";
+    }
+  }
+</script>
+</body>
+</html>

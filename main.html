@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For her.</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Yeon+Sung&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Starry background -->
+  <div class="background-container" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <div class="clouds"></div>
+  </div>
+
+  <!-- Canvas intro -->
+  <canvas id="introCanvas" aria-hidden="false"></canvas>
+
+  <!-- Homepage -->
+  <div id="homepage" aria-hidden="true">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-container">
+        <input class="checkbox" id="menu-toggle" type="checkbox" aria-controls="primary-menu" />
+        <label class="heart-icon" for="menu-toggle" aria-hidden="false"><i class="fas fa-heart"></i></label>
+
+        <ul id="primary-menu" class="menu-items" role="menu" aria-hidden="true">
+          <li role="menuitem"><a href="main.html">Home</a></li>
+          <li role="menuitem"><a href="reasons.html">I love you..</a></li>
+          <li role="menuitem"><a href="ltm.html">Letters to Malyshka.</a></li>
+          <li role="menuitem"><a href="coupons.html">Coupons</a></li>
+          <li role="menuitem"><a href="index.html">Exit</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="content-placeholder" aria-live="polite">
+      <div>
+        <div style="text-align:center; margin-top:40px;">
+          <h1 style="font-family:'Edu NSW ACT Cursive', cursive;
+                     font-size:clamp(36px,6vw,72px);
+                     margin:0;
+                     color:#ffd700;
+                     text-shadow:0 0 12px rgba(255,215,0,0.35);">
+            Welcome
+          </h1>
+
+          <h2 style="font-family:'Edu NSW ACT Cursive', cursive;
+                     font-size:clamp(28px,5vw,56px);
+                     margin:0;
+                     color:#ffd700;
+                     text-shadow:0 0 10px rgba(255,215,0,0.3);">
+            My Dear Malyshka
+          </h2>
+
+          <p style="max-width:720px; margin:20px auto 0; color:rgba(255,255,255,0.85);
+                    font-size:18px; font-family:sans-serif;">
+            The moon is beautiful isn't it?
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

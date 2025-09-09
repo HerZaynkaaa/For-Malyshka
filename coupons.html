@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coupons For My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Edu NSW ACT Cursive", cursive;
+      background: linear-gradient(135deg, #fdf2d0, #f9dca5);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 2rem;
+      color: #5a4634;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .coupon-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .coupon {
+      background: #fffdf7;
+      border: 2px dashed #5a4634;
+      border-radius: 15px;
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .coupon:hover {
+      transform: scale(1.05);
+    }
+
+    .coupon h2 {
+      font-size: 1.8rem;
+      margin: 0 0 1rem 0;
+      color: #b23a48;
+    }
+
+    .coupon p {
+      margin: 0.3rem 0;
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    .badge {
+      position: absolute;
+      top: -12px;
+      right: -12px;
+      background: #b23a48;
+      color: #fff;
+      padding: 0.5rem 0.8rem;
+      font-size: 0.9rem;
+      border-radius: 50%;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    .one-time {
+      border-color: #b23a48;
+      background: #fff4f6;
+    }
+
+    .unlimited {
+      border-color: #4a7856;
+      background: #f4fff7;
+    }
+  </style>
+</head>
+<body>
+  <h1>Coupons for My Malyshka</h1>
+
+  <div class="coupon-container">
+    <!-- Unlimited Coupons -->
+    <div class="coupon unlimited">
+      <span class="badge">∞</span>
+      <h2>Free Kisses </h2>
+      <p>redeem anytime</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon unlimited">
+      <span class="badge">∞</span>
+      <h2>Free Cuddles </h2>
+      <p>redeem anytime</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon unlimited">
+      <span class="badge">∞</span>
+      <h2>Free Hugs</h2>
+      <p>redeem anytime</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon unlimited">
+      <span class="badge">∞</span>
+      <h2>Movie Date</h2>
+      <p>Any movie of your choice</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon unlimited">
+      <span class="badge">∞</span>
+      <h2>VC</h2>
+      <p>Voice call. I'll talk.</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <!-- One-Time Coupons -->
+    <div class="coupon one-time">
+      <span class="badge">1x</span>
+      <h2>Anything Coupon</h2>
+      <p>One time special request</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon one-time">
+      <span class="badge">1x</span>
+      <h2>Anything Coupon </h2>
+      <p>One time special request</p>
+      <p>Expires: Never</p>
+    </div>
+
+    <div class="coupon one-time">
+      <span class="badge">1x</span>
+      <h2>Anything Coupon </h2>
+      <p>One time special request</p>
+      <p>Expires: Never</p>
+    </div>
+  </div>
+</body>
+</html>

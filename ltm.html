@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Letters to Malyshka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding-top: 30px;
+    }
+
+    h1 {
+      font-family: "Edu NSW ACT Cursive", cursive;
+      font-size: 3rem;
+      margin-bottom: 30px;
+      color: #f5deb3;
+      text-shadow: 1px 1px 2px #000;
+    }
+
+    .envelop {
+      width: 80%;
+      max-width: 800px;
+      height: 70%;
+      position: relative;
+    }
+
+    .envelop__front-paper {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 0.7rem;
+      border: 0.35rem solid #967b5c;
+      background-color: #ba9872;
+      clip-path: polygon(100% 0%, 50% 70%, 0% 0%, 0% 100%, 100% 100%);
+      z-index: 300;
+    }
+
+    .envelop__back-paper {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 0.7rem;
+      background-color: #967b5c;
+      clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 0% 90%);
+      z-index: 100;
+    }
+
+    .envelop__up-paper {
+      position: absolute;
+      width: 100%;
+      height: 50%;
+      border-radius: 0.7rem;
+      background-color: #967b5c;
+      z-index: 400;
+      clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
+      top: 0;
+      left: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .envelop__sticker {
+      width: 4.5rem;
+      height: 4.5rem;
+      position: absolute;
+      top: 35%;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 500;
+      background-image: url("https://www.freepnglogos.com/uploads/heart-png/emoji-heart-33.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      border-radius: 50%;
+      background-color: #fff;
+      border: 0.25rem solid #e2e2e2;
+      cursor: pointer;
+      transition: opacity 0.5s ease;
+    }
+
+    .envelop__content {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .note {
+      width: 85%;
+      height: 28%;
+      background-color: #f9f9f9;
+      overflow: hidden;
+      box-shadow: 0 0 5px rgba(0,0,0,0.6);
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      transition: transform 0.3s, height 0.3s;
+      cursor: pointer;
+    }
+
+    .note.active {
+      height: 45%;
+      transform: scale(1.05);
+      z-index: 600;
+    }
+
+    .note__text {
+      font-family: "Edu NSW ACT Cursive", cursive;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .note__text p {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Letters to Malyshka</h1>
+  <div class="envelop">
+    <div class="envelop__front-paper"></div>
+    <div class="envelop__back-paper"></div>
+    <div class="envelop__up-paper js-up-paper"></div>
+    <div class="envelop__sticker js-sticker"></div>
+    <div class="envelop__content js-envelop-content">
+      <div class="note js-note">
+        <div class="note__text">
+          <p>My dearest malyshka,
+
+Am I really that impatient? I dont really seem to have the patience to wait any longer than even a second to talk to you, but to complain is a disgrace for the morals I carry to love one as I do truly believe I would well never because love cannot be forced and but that actions speak louder than words but thats so corny stuff, anyways i should really figure out a better way to show my affection other than writing these funny little letters in the middle of the night it wouldnt really be nice if i ended this like this, that would be lame.. let me start
+
+But how can I describe what you are to me? Not just my girlfriend, not just a beloved, someone that is closer to my heart more than I am to mines, there exists no fraction of the day when my thoughts of you dont follow me, through the noise of this world to when I'm all by myself, how much you have settled so deep in the core of mines i cannot resist but adore it even more, always more than yesterday, always less than tomorrow.
+
+And people seem to collect severals baskets of adjectives to describe their partner, i may also have a few and well to me, you are implacably ethereal past salvation, the one that's mercilessly gorgeous past comprehension
+
+The night is cruel, never fails to always remind me the sorrow, the ache from your absence, oh the envy not just for the mortals that get to see you everday but for even the air around you that just gets to hug you without even asking and here I yearn even if I were deserving enough to be the air to simply just exist, but all I am left with is just words, and that I always fear these words, as they fail me, the language will never be enough to express human emotions, especially love
+
+And its unbearable when you're not talking to me because it feels like a betrayal for every word I speak, a betrayal to the longing conversation i always carry with me with my heart</p>
+        </div>
+      </div>
+      <div class="note js-note">
+        <div class="note__text">
+          <p>My dearest malyshka,
+
+Its a shallow day, the rain doesnt seem to stop, through the whole night, or the day. Its almost as if it cant bear the weight of its own, how relatable for my naive heart to pour its emotions, like theres nothing but just rain. 
+
+I sit by the window all day, The rain is loud and my thoughts of you were still louder. How strange to find comfort in such storm outside, especially inside, my little heart perhaps it strives more fiercly almost if the sky knew, they were having a battle! 
+
+I tried to sleep, but as each drop fell, it rather reminds me of the distance between us what this rain has done to me, trying to sleep but here writing anyway because I cannot seem to hold the flood of emotions. Only if you were here, maybe the air would be lighter, and the rain even calm, carrying myself to you, for you to be the only weather of my heart
+
+With deep affection,
+Zaika</p>
+        </div>
+      </div>
+      <div class="note js-note">
+        <div class="note__text">
+          <p>And I love you so much.</p>
+          <p>thank you for everything. &hearts;</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const notes = document.querySelectorAll(".js-note");
+    const sticker = document.querySelector(".js-sticker");
+    const flap = document.querySelector(".js-up-paper");
+
+    notes.forEach(note => {
+      note.addEventListener("click", () => {
+        if (note.classList.contains("active")) {
+          note.classList.remove("active");
+        } else {
+          notes.forEach(n => n.classList.remove("active"));
+          note.classList.add("active");
+        }
+      });
+    });
+
+    // clicking stamp hides flap and stamp
+    sticker.addEventListener("click", function() {
+      sticker.style.opacity = "0";
+      flap.style.opacity = "0";
+      setTimeout(() => {
+        sticker.style.display = "none";
+        flap.style.display = "none";
+      }, 500);
+    });
+  </script>
+</body>
+</html>
