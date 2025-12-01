@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01052025.</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shizuru&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --glow-color: rgba(220, 47, 2, 0.6); /* radial glow #dc2f02 */
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background: radial-gradient(circle at center, #941b0c, #621708, #210000);
+        animation: bgShift 18s ease-in-out infinite alternate;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: none;
+    }
+
+    @keyframes bgShift {
+        0% { background-position: 0% 0%; }
+        100% { background-position: 100% 100%; }
+    }
+
+    /* Cursor Glow */
+    #cursor-glow {
+        position: fixed;
+        width: 350px;
+        height: 350px;
+        border-radius: 50%;
+        background: radial-gradient(circle, var(--glow-color), rgba(220,47,2,0) 70%);
+        pointer-events: none;
+        transform: translate(-50%, -50%);
+        mix-blend-mode: screen;
+        z-index: 1;
+    }
+
+    .container {
+        position: relative;
+        text-align: center;
+        color: white;
+        z-index: 5;
+        padding: 20px;
+    }
+
+    /* Main Title */
+    .title {
+        font-family: "League Script", cursive;
+        font-size: 4.6rem;
+        margin-bottom: 5px;
+        margin-top: -20px;
+        letter-spacing: 1px;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Date Display */
+    .subtitle {
+        font-family: "Neonderthaw", cursive;
+        font-size: 3.5rem;
+        margin: 0;
+        margin-top: 10px;
+        color: #ffddd2;
+        text-shadow: 0 0 20px rgba(255, 200, 200, 0.4);
+    }
+
+    .since {
+        margin-top: -5px;
+        opacity: 0.85;
+        font-size: 1.7rem;
+        font-family: "League Script", cursive;
+    }
+
+    /* Timer Layout */
+    .timer {
+        margin-top: 60px;
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        flex-wrap: wrap;
+    }
+
+    .unit {
+        text-align: center;
+    }
+
+    .value {
+        font-size: 4rem;
+        font-family: "Shizuru", cursive;
+        line-height: 1.1;
+    }
+
+    .label {
+        font-size: 1.8rem;
+        opacity: 0.8;
+        margin-top: -8px;
+        font-family: "Shizuru", cursive;
+    }
+</style>
+</head>
+
+<body>
+
+<div id="cursor-glow"></div>
+
+<div class="container">
+    <div class="title">Days since You and I, became us</div>
+
+    <div class="subtitle">01 / 05 / 2025</div>
+    <div class="since">Thursday, 1 May 2025</div>
+
+    <div class="timer">
+        <div class="unit">
+            <div class="value" id="years">0</div>
+            <div class="label">years</div>
+        </div>
+
+        <div class="unit">
+            <div class="value" id="months">0</div>
+            <div class="label">months</div>
+        </div>
+
+        <div class="unit">
+            <div class="value" id="days">0</div>
+            <div class="label">days</div>
+        </div>
+
+        <div class="unit">
+            <div class="value" id="hours">0</div>
+            <div class="label">hours</div>
+        </div>
+
+        <div class="unit">
+            <div class="value" id="minutes">0</div>
+            <div class="label">minutes</div>
+        </div>
+
+        <div class="unit">
+            <div class="value" id="seconds">0</div>
+            <div class="label">seconds</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const startDate = new Date("May 1, 2025 22:47:00").getTime();
+
+    function updateTimer() {
+        const now = new Date().getTime();
+        let diff = now - startDate;
+
+        let seconds = Math.floor(diff / 1000);
+        let minutes = Math.floor(seconds / 60);
+        let hours = Math.floor(minutes / 60);
+        let days = Math.floor(hours / 24);
+
+        let years = Math.floor(days / 365);
+        days %= 365;
+
+        let months = Math.floor(days / 30);
+        days %= 30;
+
+        document.getElementById("years").innerText = years;
+        document.getElementById("months").innerText = months;
+        document.getElementById("days").innerText = days;
+        document.getElementById("hours").innerText = hours % 24;
+        document.getElementById("minutes").innerText = minutes % 60;
+        document.getElementById("seconds").innerText = seconds % 60;
+    }
+
+    setInterval(updateTimer, 1000);
+    updateTimer();
+
+    /* Cursor Glow Movement */
+    const glow = document.getElementById("cursor-glow");
+    document.addEventListener("mousemove", (e) => {
+        glow.style.left = e.clientX + "px";
+        glow.style.top = e.clientY + "px";
+    });
+</script>
+
+</body>
+</html>
